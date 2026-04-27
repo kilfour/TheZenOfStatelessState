@@ -66,7 +66,7 @@ What is more of a concern is that `Random` is, even though better protected, sti
 ready to be taken for a ride by an unaware team mate of ours.
 
 ### Can We Fix It ?
-Yes, we can:  
+**Yes, we can !**  
 Well we can't do away with the state entirely, it is a statefull system after all.
 But by chaining the function calls, effectively turning a statement block into an expression,
 we already made it really hard to mess up the ordering of things.  
